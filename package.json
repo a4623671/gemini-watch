@@ -1,0 +1,15 @@
+{
+  "name": "gemini-watch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ask Gemini by voice from an Amazfit Active 2 (Zepp OS mini program).",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "zeus build",
+    "preview": "zeus preview"
+  },
+  "dependencies": {
+    "@zeppos/zml": "0.0.50"
+  }
+}
