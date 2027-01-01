@@ -10,6 +10,6 @@
     "preview": "zeus preview"
   },
   "dependencies": {
-    "@zeppos/zml": "0.0.50"
+    "@zeppos/zml": "0.0.43"
   }
 }

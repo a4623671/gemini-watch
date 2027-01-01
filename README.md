@@ -12,13 +12,15 @@
 ## 用手機直接安裝
 
 1. 在手機 Zepp App 打開「我的 → 設定 → 關於」，連點 Zepp 圖示 7 次，開啟開發者模式。
-2. 在開發者模式裡點掃描，掃你的錶型那一張：
+2. 在開發者模式按右上角的 ＋ 掃描，掃你的錶型那一張：
 
 | 圓錶 | 方錶 |
 |---|---|
-| <img src="install/qr-round.png" alt="圓錶安裝 QR code" width="260"> | <img src="install/qr-square.png" alt="方錶安裝 QR code" width="260"> |
+| <img src="install/qr-round-preview1.png" alt="圓錶安裝 QR code" width="260"> | <img src="install/qr-square-preview1.png" alt="方錶安裝 QR code" width="260"> |
 
-`install/` 裡的安裝檔是在雲端編譯的，還沒有在真的手錶上裝過。裝不起來的話，改用下面的方法自己編譯。
+App 會出現在開發者模式的「小程式」分頁。
+
+`install/` 裡是預覽模式的安裝檔，因為 Zepp App 的開發者模式只收這種（`zeus build` 做的正式版會被拒絕）。檔案是在雲端編譯的，還沒有在真的手錶上跑過。安裝檔帶有 48 小時的期限欄位，過期後掃不了的話要重新編譯。
 
 ## 自己編譯再安裝（在 Mac 上做）
 
@@ -71,5 +73,7 @@
 ```
 npm test
 ```
+
+`@zeppos/zml` 固定在 0.0.43：0.0.50 用了手錶編譯器看不懂的語法，預覽模式會編譯失敗。
 
 測試用假的手錶、手機和 Google 跑完整流程，不需要安裝任何套件。模擬器不能錄音，所以錄音要在真的手錶上試。裝了 ffmpeg 的話，會順便檢查 Ogg 檔能不能解碼。
